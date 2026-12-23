@@ -16,3 +16,11 @@ Projeto colaborativo entre Ciência de Dados e Análise de Dados, envolvendo an�
 | cb_person_default_on_file      | Histórico de inadimplência                                |
 | cb_person_cred_hist_length     | Tempo de histórico de crédito (em anos)                   |
 | loan_status                    | Situação do empréstimo (0 = adimplente, 1 = inadimplente) |
+
+## Origem dos Dados
+
+O dataset **Credit Risk Dataset** foi disponibilizado na plataforma Kaggle por **Lao Tse**, contendo dados simulados de características pessoais, financeiras e de crédito, com o objetivo de possibilitar análises de risco de crédito e estudos de previsão de inadimplência.
+
+- **Autor:** Lao Tse
+- **Fonte:** [Kaggle – Credit Risk Dataset](https://www.kaggle.com/datasets/laotse/credit-risk-dataset)
+- **Licença:** CC0 (Domínio Público)

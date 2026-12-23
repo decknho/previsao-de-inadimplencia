@@ -51,7 +51,6 @@ preprocessor = ColumnTransformer(
 # Definindo o pipeline de pré-processamento para inadimplência
 pipeline_inadiplencia = Pipeline(steps=[
     ('preprocessor', preprocessor),
-    ('smote', SMOTE(random_state=42))
 ])
 
 # Treinando o pipeline de pré-processamento com o dataset completo
@@ -59,7 +58,7 @@ X = dataset.drop(target, axis=1)
 y = dataset[target]
 
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
-pipeline_inadiplencia.fit(X_train, y_train)
+pipeline_inadiplencia.fit(X_train)
 
 
 # Exportando o pipeline de pré-processamento

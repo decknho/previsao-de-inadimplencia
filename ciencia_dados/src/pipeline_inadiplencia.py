@@ -37,7 +37,7 @@ loan_grade = ['A', 'B', 'C', 'D', 'E', 'F', 'G']
 preprocessor = ColumnTransformer(
     transformers=[
         # Transformação das variáveis nominais
-        ("nominal", OneHotEncoder(handle_unknown='ignore'), colunas_categoricas),
+        ("nominal", OneHotEncoder(handle_unknown='ignore', drop='first'), colunas_categoricas),
 
         # Transformação das variáveis ordinais
         ("ordinal", OrdinalEncoder(categories=[loan_grade]), colunas_ordinal),

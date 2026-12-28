@@ -22,7 +22,7 @@ dataset = pd.read_csv(DATA_PATH)
 # Definindo o alvo e as colunas categóricas, numéricas e ordinais
 target = 'loan_status'
 
-colunas_categoricas = ['person_home_ownership', 'loan_intent', 'loan_grade']
+colunas_categoricas = ['person_home_ownership', 'loan_intent']
 
 colunas_numericas = dataset.select_dtypes(include=['int64', 'float64']).columns.tolist()
 colunas_numericas.remove(target)

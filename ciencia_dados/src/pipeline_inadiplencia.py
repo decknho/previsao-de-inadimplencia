@@ -64,4 +64,4 @@ pipeline_inadiplencia.fit(X_train)
 # Exportando o pipeline de pré-processamento
 import joblib
 
-# joblib.dump(pipeline_inadiplencia, '../modelos/pipeline_inadimplencia.pkl')
+joblib.dump(pipeline_inadiplencia, '../modelos/pipeline_inadimplencia.pkl')
